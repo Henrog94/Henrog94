@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hello, I'm Roger
 
-<!--
-**Henrog94/Henrog94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> A passionate student focused on creating clean, functional, and user-friendly digital experiences.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a developer in training with a passion for technology, creativity, and continuous learning. I enjoy turning ideas into interactive experiences and expanding my knowledge through hands-on projects.
+
+## Current Focus
+
+🔭 Building: Web applications and programming projects  
+🌱 Learning: JavaScript, modern web development, and software engineering practices  
+👯 Collaborating: Open-source projects and developer communities  
+🤔 Improving: Code quality, architecture, and problem-solving skills  
+💬 Discuss: Web development, technology, gaming, and creative projects  
+📫 Contact: [henkelroger@yahoo.com]  
+😄 Pronouns: He/Him  
+⚡ Fun fact: I enjoy exploring the intersection between technology, design, and creativity.
+
+## Skills
+
+💻 Full-Stack Development  
+🎨 UI/UX Design Principles  
+⚙️ Programming Fundamentals  
+🔧 Git & Version Control  
+
+## My Developer Journey
+
+I am continuously learning, building, and improving my skills with the goal of becoming a well-rounded developer capable of creating meaningful software solutions.
